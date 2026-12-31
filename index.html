@@ -5,155 +5,334 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Sridatta Kashyap | 3D Artist</title>
+    <title>Sridatta Kashyap — Creative Portfolio</title>
 
-    <meta name="description" content="Portfolio of Sridatta Kashyap — 3D Artist, Environment Artist and Creative Generalist.">
+    <meta name="description" content="Sridatta Kashyap — 3D Artist, Environment Artist and Creative Generalist.">
+
+    <meta name="theme-color" content="#080808">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header class="navbar">
-        <a href="#" class="logo">SK<span>.</span></a>
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
 
-        <nav>
-            <a href="#home">HOME</a>
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            SK<span>®</span>
+        </a>
+
+        <nav class="nav-links">
             <a href="#work">WORK</a>
             <a href="#about">ABOUT</a>
             <a href="#contact">CONTACT</a>
         </nav>
 
-        <span class="availability">PORTFOLIO © 2026</span>
+        <div class="nav-status">
+            <span class="status-dot"></span>
+            AVAILABLE FOR OPPORTUNITIES
+        </div>
+
     </header>
+
 
     <main>
 
+        <!-- HERO -->
         <section class="hero" id="home">
 
-            <div class="hero-image"></div>
-            <div class="hero-overlay"></div>
+            <div class="hero-background"></div>
+            <div class="hero-shade"></div>
+
+            <div class="hero-top">
+                <span>INDEPENDENT CREATIVE PORTFOLIO</span>
+                <span>INDIA / 2026</span>
+            </div>
 
             <div class="hero-content">
 
-                <p class="eyebrow">3D ARTIST / CREATIVE GENERALIST</p>
+                <p class="eyebrow hero-reveal">
+                    3D ARTIST / ENVIRONMENT / VISUAL STORYTELLING
+                </p>
 
-                <h1>
-                    SRIDATTA<br>
-                    <span>KASHYAP.</span>
+                <h1 class="hero-title hero-reveal">
+                    SRIDATTA
+                    <span>KASHYAP<span class="period">.</span></span>
                 </h1>
 
-                <div class="hero-bottom">
+                <div class="hero-bottom hero-reveal">
+
                     <p>
-                        Creating worlds, crafting visuals<br>
-                        and bringing imagination to life.
+                        Building visual worlds.<br>
+                        Exploring creative possibilities.
                     </p>
 
-                    <a href="#work" class="explore">
-                        EXPLORE MY WORK <span>↗</span>
+                    <a href="#work" class="circle-link">
+                        <span>EXPLORE<br>MY WORK</span>
+                        <span class="circle-arrow">↘</span>
                     </a>
+
                 </div>
 
             </div>
 
             <div class="hero-footer">
-                <span>BASED IN INDIA</span>
-                <span>SCROLL TO EXPLORE ↓</span>
+                <span>SCROLL TO EXPLORE</span>
+                <span>001 — 006</span>
             </div>
 
         </section>
 
+
+        <!-- INTRODUCTION -->
+        <section class="intro section" id="intro">
+
+            <div class="section-label">
+                <span>01 / INTRODUCTION</span>
+                <span>THE CREATIVE SPACE</span>
+            </div>
+
+            <h2 class="intro-heading">
+                I CREATE
+                <span>VISUAL WORLDS</span>
+                THAT CONNECT
+                <span>ART & TECHNOLOGY.</span>
+            </h2>
+
+            <div class="intro-bottom">
+                <p>
+                    Exploring environments, 3D art, animation,
+                    visual effects and cinematic experiences.
+                </p>
+
+                <span class="intro-index">SCROLL TO DISCOVER ↘</span>
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT GALLERY -->
         <section class="work section" id="work">
 
-            <div class="section-heading">
-                <p class="eyebrow">A SELECTION OF MY WORK</p>
-                <h2>Selected <i>Works.</i></h2>
+            <div class="section-label">
+                <span>02 / SELECTED WORKS</span>
+                <span>A COLLECTION OF VISUAL EXPERIMENTS</span>
             </div>
 
-            <div class="project-grid">
+            <div class="work-heading">
+                <h2>SELECTED<br><span>PROJECTS.</span></h2>
+                <p>SCROLL TO MOVE THROUGH THE WORK ↔</p>
+            </div>
 
-                <article class="project">
-                    <div class="project-image">
-                        <img src="assets/images/hero.jpg" alt="Environment artwork">
-                    </div>
-                    <div class="project-info">
-                        <h3>Hidden Valley</h3>
-                        <span>ENVIRONMENT ART / UE5</span>
-                    </div>
-                </article>
+            <div class="gallery-window">
 
-                <article class="project">
-                    <div class="project-image placeholder">
-                        <span>PROJECT 02</span>
-                    </div>
-                    <div class="project-info">
-                        <h3>Project Title</h3>
-                        <span>3D ART / DESIGN</span>
-                    </div>
-                </article>
+                <div class="gallery-track">
 
-                <article class="project">
-                    <div class="project-image placeholder">
-                        <span>PROJECT 03</span>
-                    </div>
-                    <div class="project-info">
-                        <h3>Project Title</h3>
-                        <span>ANIMATION / VFX</span>
-                    </div>
-                </article>
+                    <!-- PROJECT 01 -->
+                    <article class="project-card">
 
-                <article class="project">
-                    <div class="project-image placeholder">
-                        <span>PROJECT 04</span>
-                    </div>
-                    <div class="project-info">
-                        <h3>Project Title</h3>
-                        <span>CINEMATOGRAPHY</span>
-                    </div>
-                </article>
+                        <div class="project-image project-one">
+                            <img
+                                src="assets/images/hero.jpg"
+                                alt="Hidden Valley environment artwork"
+                            >
+                            <span class="project-number">01 / 04</span>
+                            <span class="image-label">ENVIRONMENT ART</span>
+                        </div>
+
+                        <div class="project-details">
+                            <div>
+                                <span class="project-category">UNREAL ENGINE 5</span>
+                                <h3>Hidden Valley</h3>
+                            </div>
+                            <span class="project-arrow">↗</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 02 -->
+                    <article class="project-card">
+
+                        <div class="project-image project-two">
+                            <div class="project-placeholder">
+                                <span>02</span>
+                                <p>YOUR NEXT<br>VISUAL WORLD</p>
+                            </div>
+                            <span class="project-number">02 / 04</span>
+                            <span class="image-label">3D ART</span>
+                        </div>
+
+                        <div class="project-details">
+                            <div>
+                                <span class="project-category">MODELLING / LIGHTING</span>
+                                <h3>Visual Studies</h3>
+                            </div>
+                            <span class="project-arrow">↗</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 03 -->
+                    <article class="project-card">
+
+                        <div class="project-image project-three">
+                            <div class="project-placeholder">
+                                <span>03</span>
+                                <p>MOTION IN<br>EVERY FRAME</p>
+                            </div>
+                            <span class="project-number">03 / 04</span>
+                            <span class="image-label">ANIMATION</span>
+                        </div>
+
+                        <div class="project-details">
+                            <div>
+                                <span class="project-category">3D ANIMATION</span>
+                                <h3>Motion Experiments</h3>
+                            </div>
+                            <span class="project-arrow">↗</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 04 -->
+                    <article class="project-card">
+
+                        <div class="project-image project-four">
+                            <div class="project-placeholder">
+                                <span>04</span>
+                                <p>BEYOND THE<br>FRAME</p>
+                            </div>
+                            <span class="project-number">04 / 04</span>
+                            <span class="image-label">VISUAL EFFECTS</span>
+                        </div>
+
+                        <div class="project-details">
+                            <div>
+                                <span class="project-category">VFX / COMPOSITING</span>
+                                <h3>Visual Experiments</h3>
+                            </div>
+                            <span class="project-arrow">↗</span>
+                        </div>
+
+                    </article>
+
+                </div>
 
             </div>
+
+            <div class="gallery-footer">
+                <span>SELECTED CREATIVE WORK</span>
+                <span>DRAG / SCROLL TO EXPLORE</span>
+            </div>
+
         </section>
 
+
+        <!-- ABOUT -->
         <section class="about section" id="about">
-            <p class="eyebrow">A LITTLE ABOUT ME</p>
-            <h2>
-                I create visual experiences
-                through <i>art, technology</i>
-                and imagination.
-            </h2>
-            <p class="about-description">
-                I'm Sridatta Kashyap, a creative artist passionate
-                about 3D environments, animation, visual effects
-                and cinematic storytelling.
-            </p>
+
+            <div class="section-label">
+                <span>03 / THE ARTIST</span>
+                <span>ABOUT ME</span>
+            </div>
+
+            <div class="about-content">
+
+                <h2>
+                    CREATIVITY<br>
+                    HAS NO<br>
+                    <span>BOUNDARIES.</span>
+                </h2>
+
+                <div class="about-text">
+
+                    <p>
+                        I'm Sridatta Kashyap, a creative artist
+                        interested in building immersive visual
+                        experiences through 3D, environments,
+                        animation and visual effects.
+                    </p>
+
+                    <p>
+                        I enjoy experimenting with different
+                        tools, techniques and visual styles to
+                        bring ideas into reality.
+                    </p>
+
+                    <div class="skills">
+                        <span>UNREAL ENGINE</span>
+                        <span>MAYA</span>
+                        <span>3D MODELLING</span>
+                        <span>ENVIRONMENT ART</span>
+                        <span>ANIMATION</span>
+                        <span>VFX</span>
+                        <span>COMPOSITING</span>
+                    </div>
+
+                </div>
+
+            </div>
+
         </section>
 
+
+        <!-- CONTACT -->
         <section class="contact section" id="contact">
-            <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
-            <h2>Let's create<br><i>something great.</i></h2>
-            <a href="mailto:your@email.com" class="contact-link">
+
+            <div class="section-label">
+                <span>04 / GET IN TOUCH</span>
+                <span>LET'S CONNECT</span>
+            </div>
+
+            <p class="contact-eyebrow">
+                HAVE AN IDEA? LET'S BRING IT TO LIFE.
+            </p>
+
+            <h2>
+                LET'S CREATE<br>
+                <span>SOMETHING.</span>
+            </h2>
+
+            <a href="mailto:your@email.com" class="contact-button">
                 GET IN TOUCH ↗
             </a>
+
         </section>
 
     </main>
 
-    <footer>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="footer-logo">SK®</a>
+
         <span>© 2026 SRIDATTA KASHYAP</span>
-        <span>DESIGNED & BUILT WITH PASSION.</span>
+
+        <a href="#home">BACK TO TOP ↑</a>
+
     </footer>
 
+
+    <!-- GSAP -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
 
     <script src="script.js"></script>
-    
+
 </body>
 </html>
